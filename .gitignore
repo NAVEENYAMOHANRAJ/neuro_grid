@@ -1,0 +1,25 @@
+# Ignore dataset folder
+backend/data/
+
+# Ignore CSV and TXT datasets
+*.csv
+*.txt
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Node modules (frontend)
+node_modules/
+
+# Environment variables
+.env
+
+# System files
+.DS_Store
+Thumbs.db
